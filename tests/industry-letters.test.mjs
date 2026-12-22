@@ -11,5 +11,5 @@ test('every professional field offers PT/EN letters for first-job and experience
  }
 });
 test('new guide is reachable, translated and linked to a valid template without removing previous guidance',()=>{
- assert.equal(guides.length,6);assert.equal(guides.filter(g=>g.slug===letterGuide.slug).length,1);assert.equal(new Set(guides.map(g=>g.slug)).size,6);assert.equal(letterGuide.model,'atlas');assert.equal(letterGuide.sections.length,letterGuideEnglish.sections.length);assert.ok(letterTranslationPairs.every(([pt,en])=>pt&&en));assert.ok(letterGuide.sections.some(s=>s.text.includes('temporário')));
+ assert.equal(guides.length,7);assert.equal(guides.filter(g=>g.slug===letterGuide.slug).length,1);assert.equal(new Set(guides.map(g=>g.slug)).size,7);assert.ok(guides.some(g=>g.slug==='curriculum-vitae-mocambique-2027'));assert.equal(letterGuide.model,'atlas');assert.equal(letterGuide.sections.length,letterGuideEnglish.sections.length);assert.ok(letterTranslationPairs.every(([pt,en])=>pt&&en));assert.ok(letterGuide.sections.some(s=>s.text.includes('temporário')));
 });

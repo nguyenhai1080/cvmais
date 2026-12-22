@@ -7,22 +7,24 @@ export type Profession = {
 };
 export const professions:readonly Profession[]=[
   {
-    slug:'motorista',name:'Motorista',title:'Modelo de CV para Motorista em Moçambique | CVMais',
-    description:'Prepara um CV para motorista com exemplos de perfil, experiência e competências. Escolhe um modelo gratuito e descarrega o PDF no CVMais.',
-    h1:'Modelo de CV para Motorista em Moçambique',
+    slug:'motorista',name:'Motorista',title:'CV de Motorista em Moçambique: Modelo e Perfil Profissional | CVMais',
+    description:'Vê exemplos de perfil de motorista profissional, carta de condução, experiência e competências. Cria um CV grátis em Moçambique e descarrega em PDF.',
+    h1:'CV de Motorista em Moçambique: modelo e perfil profissional',
     intro:'Um CV para motorista deve ajudar a empresa a perceber que tipo de condução conheces e como organizas o teu trabalho. Explica, quando for verdade, as rotas que realizaste, o cuidado com a viatura, a documentação de transporte e o contacto com clientes. Se ainda procuras a primeira oportunidade, destaca a formação e as actividades que consegues demonstrar.',
     model:'classico',modelName:'Maputo · Clássico',area:'logistica',audience:'Transporte de passageiros, distribuição, entregas e apoio logístico',
     advice:[
       {title:'Indica a carta de condução correcta',body:'Inclui apenas a categoria que tens efectivamente válida. Se a vaga exigir transporte de passageiros ou mercadorias, confirma os requisitos do anúncio. Nunca apresentes uma autorização ou formação que ainda não possuis.'},
       {title:'Explica que percursos realizaste',body:'Descreve entregas urbanas, viagens entre distritos, controlo de guias ou registo de quilometragem, conforme a tua experiência. Indica tarefas concretas em vez de uma lista genérica de qualidades.'},
-      {title:'Mostra organização e segurança',body:'Quando se aplicar, menciona verificações antes da partida, comunicação de avarias, respeito pelos procedimentos de segurança e entrega de documentação. Mantém as descrições curtas e verificáveis.'}
+      {title:'Mostra organização e segurança',body:'Quando se aplicar, menciona verificações antes da partida, comunicação de avarias, respeito pelos procedimentos de segurança e entrega de documentação. Mantém as descrições curtas e verificáveis.'},
+      {title:'Como escrever um perfil de motorista profissional',body:'Escreve duas ou três frases: identifica o tipo de transporte que conheces, uma tarefa relevante e uma competência demonstrável. Para distribuição: «Motorista com prática em entregas, conferência de guias e organização de percursos». Para passageiros: «Motorista com experiência no transporte de passageiros, atendimento e verificação da viatura antes da partida». Para primeiro emprego: «Candidato a motorista com carta de condução válida da categoria exigida pela vaga e formação em condução. Procuro uma primeira oportunidade e valorizo a segurança e a pontualidade». Estes exemplos são fictícios: adapta-os à tua carta, formação e experiência reais.'}
     ],
     profile:'Motorista com experiência em entregas urbanas e organização de percursos. Verifico a documentação das entregas e comunico necessidades de manutenção à equipa. Procuro contribuir para um serviço pontual e seguro.',
     activity:'Motorista de distribuição · Empresa fictícia\nRealização de entregas em percursos definidos pela equipa, confirmação das guias e comunicação de ocorrências. Verificação básica da viatura antes das saídas.',
     skills:['Organização de rotas','Conferência de guias','Comunicação com clientes','Verificação básica da viatura'],
     questions:[
       {q:'Devo colocar a categoria da carta no CV?',a:'Sim, se for relevante e estiver válida. Não publiques números de documentos pessoais desnecessários.'},
-      {q:'E se ainda não tenho experiência?',a:'Descreve formação, actividades supervisionadas ou tarefas reais. Não transformes uma actividade informal em emprego fictício.'}
+      {q:'E se ainda não tenho experiência?',a:'Descreve formação, actividades supervisionadas ou tarefas reais. Não transformes uma actividade informal em emprego fictício.'},
+      {q:'O que colocar no perfil profissional de um motorista?',a:'Indica o tipo de condução ou transporte que conheces, tarefas concretas e competências relevantes para a vaga. Refere a categoria da carta apenas se for válida; evita números de documentos e anos de experiência inventados.'}
     ]
   },
   {
